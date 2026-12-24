@@ -15,3 +15,7 @@ Kế hoạch và nội dung cho kênh YouTube học tiếng Anh.
 - Tập 4: người cho thuê phòng là ông Reed, vị khách đội mũ đen ở tập 3. Vợ ông đang ở viện dưỡng lão. Nhà có vài quy định kỳ lạ.
 - Tập 11: buổi phỏng vấn là cho việc hỗ trợ bệnh nhân người Việt vào thứ Bảy ở chỗ bác sĩ Hart, bắt đầu vào mùa xuân.
 - Morag, chủ quán, đến từ một hòn đảo ở Scotland và nói rất nhanh.
+
+## Video
+
+Mã nguồn dựng video nằm trong [`video/`](video/README.md).

@@ -1,0 +1,18 @@
+{
+  "name": "learn-eng-video",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/tap01-thu.tsx",
+    "render": "remotion render src/tap01-thu.tsx tap01-thu out/tap01-thu.mp4 --crf=18"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.0.0"
+  }
+}
