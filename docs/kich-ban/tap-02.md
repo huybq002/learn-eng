@@ -89,7 +89,7 @@ This morning, I said, "Yes, no problem." I am not going to make that mistake aga
 
 "I'm sorry," I say. "Could you say that again, please?"
 
-"Of course," says Doctor Hart, and this time she speaks slowly. "I need someone who speaks Vietnamese. Is that you?"
+"Of course," says Doctor Hart, and this time she speaks slowly. "I need someone who speaks Vietnamese. I think I need you."
 
 ## [5 CỤM TỪ]
 

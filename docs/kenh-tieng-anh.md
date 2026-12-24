@@ -53,12 +53,12 @@ Kênh tham khảo (đều lập từ 9/2025 trở lại đây):
 
 ## 4. Công thức một tập (12 - 30 phút)
 
-1. 0:00 Một câu gây tò mò lấy từ truyện, không chào hỏi dài.
-2. 0:20 Truyện đọc chậm, chữ chạy trên hình.
-3. Giải thích 5 cụm từ, mỗi cụm có một ví dụ mới.
-4. Nghe lại truyện ở tốc độ bình thường.
-5. Nhắc lại theo (shadowing) 5 câu.
-6. Một câu hỏi để người xem trả lời ở bình luận.
+1. 0:00 Sự cố lớn nhất của tập, rồi tua ngược về đầu chuyện.
+2. Các cảnh thoại ngắn khoảng 30 - 60 giây, mỗi cảnh có một tình huống hoặc trò đùa mới.
+3. Một câu đố giữa truyện, đúng lúc nhân vật bí từ.
+4. Năm cụm từ, mỗi cụm có một cảnh mới.
+5. Nhắc lại theo 5 câu.
+6. Một câu hỏi để người xem bình luận, rồi hé lộ tập sau.
 
 Ba kênh dẫn đầu ở trên đăng 10 - 12 video dài mỗi tháng, nên nhịp đăng là **3 tập/tuần**, kèm 1 Short cắt từ mỗi tập.
 
@@ -83,74 +83,7 @@ Mẫu tiêu đề: `[Tên truyện] | Slow English Story for Beginners (A2-B1)`
 
 ## 6. Kịch bản tập 1
 
-**Tiêu đề:** My First Day at Work (I Made a Big Mistake) | Slow English Story (A2-B1)
-**Thumbnail:** Linh hoảng hốt, cà phê đổ trên máy tính. Chữ: **"MY FIRST DAY"**
-
-**[MỞ ĐẦU]**
-Ten minutes into my first day at work, I poured coffee on a customer's laptop. This is what happened next.
-
-**[TRUYỆN - đọc chậm]**
-My name is Linh. I am twenty-seven years old, and I moved to a new country three weeks ago.
-
-Today is my first day at a small café. I arrive early. I am so early that the door is still locked. I stand outside in the cold and practise one sentence. "Hello, I'm Linh. Nice to meet you. Hello, I'm Linh. Nice to meet you."
-
-A tall man walks up with a key in his hand. "You must be the new girl," he says. "I'm Tom."
-
-I open my mouth. My perfect sentence is gone. "Hello," I say. "I'm nice."
-
-Tom looks at me. Then he smiles. "Good to know," he says. "Come in, Nice."
-
-Inside, Tom shows me everything. The cups are here. The milk is there. He speaks fast. I nod and say, "Yes, yes, okay." But I understand only half of it.
-
-At eight o'clock, the customers come in. A woman in a grey coat sits by the window. She opens her laptop and starts to type. She looks very busy and very serious.
-
-"Can you take this to her?" Tom asks. He gives me a large coffee.
-
-It is only ten steps. I count them. One, two, three. I look at the cup. I do not look at the floor. And on the floor, there is a bag.
-
-My foot hits the bag. The coffee flies. It lands on the table, on her papers, and on her laptop.
-
-The whole café goes quiet.
-
-I want to run. I want to go home, to my real home, nine thousand kilometres away. But I take a breath, and I say, "I am so sorry. It was my fault. Let me help you."
-
-Tom runs over with a towel. We turn off the laptop and dry it. The woman says nothing. She looks at the black screen. Then she looks at me.
-
-"Is it your first day?" she asks.
-
-"Yes," I say. My voice is very small.
-
-She picks up her bag, the bag from the floor. "I left this in the way," she says. "So it was my fault too." Then she laughs. "On my first day as a doctor, I called my boss 'Mum'."
-
-I laugh. Tom laughs. The café is noisy again.
-
-She presses the button on her laptop. We all wait. One second. Two seconds. Three. The screen turns on.
-
-At the end of the day, I find something under her cup. It is a small piece of paper. It says: "Day two will be better."
-
-But there is a phone number on the other side, and one more line: "Call me. I may have a job for you."
-
-**[5 CỤM TỪ]**
-Now let's look at five useful phrases.
-
-One. *It was my fault.* This means, "I did it. I am responsible." For example: "We missed the train. It was my fault. I woke up late."
-
-Two. *Let me help you.* This is a warm way to offer help. For example: "That box looks heavy. Let me help you."
-
-Three. *In the way.* Something in the way stops people from passing. For example: "Can you move your bike? It's in the way."
-
-Four. *Take a breath.* This means to stop for a moment and be calm. For example: "Take a breath before you answer the question."
-
-Five. *Good to know.* We say this when we hear useful information. Tom says it as a joke. For example: "The shop closes at six." "Good to know."
-
-**[NGHE LẠI]**
-Now listen to the story again, at a normal speed. This time, try not to read the words. *(phát lại truyện, tốc độ bình thường)*
-
-**[NHẮC LẠI THEO - chừa 4 giây sau mỗi câu]**
-I am so sorry. / It was my fault. / Let me help you. / Your bag is in the way. / Day two will be better.
-
-**[KẾT]**
-What was your biggest mistake on a first day? Tell me in the comments, in English. Small mistakes are welcome here. In the next episode, Linh's boss speaks, and Linh doesn't understand a single word. See you on Wednesday.
+Xem [kich-ban/tap-01.md](kich-ban/tap-01.md): bản thoại, khoảng 12 phút.
 
 ## 7. Điều kiện kiếm tiền
 
