@@ -40,6 +40,11 @@ Kết quả: `out/tap01-v2.mp4`. Xem và chỉnh trực tiếp bằng `npm run s
 | `src/char.tsx` | Nhân vật Linh, Tom, bác sĩ Hart: dáng, nét mặt, khẩu hình, tay chân |
 | `src/props.tsx` | Quán cà phê, cốc, laptop, túi, bàn ghế |
 | `src/tap01-v2.tsx` | **Bản mới (48 giây):** nhân vật tự thoại, dừng hình, tua ngược, câu đố |
+| `src/khung.tsx` | Khung dùng chung cho các tập mới: máy quay, phụ đề chia trang, chữ bật, nền |
+| `src/tap01-c23.tsx` | **Tập 1, cảnh 2 và 3 (99 giây):** bồ câu, nút đỏ. Dựng: `python scripts/giong_qwen.py tap01-c23`, `python scripts/am_thanh_c23.py`, `npm run render:c23` |
+| `src/bia-c23.tsx` | Ảnh bìa của đoạn này |
+| `src/ngoai.tsx` | Phông mặt tiền quán (`npm run nen`, `npm run ngoai` rồi `python scripts/nen.py`) |
+| `scripts/am_thanh_lib.py` | Bộ nhạc và tiếng động dùng chung |
 | `src/nen.tsx`, `scripts/nen.py` | Phông quán cà phê rõ nét, mờ, lạnh (`npm run nen` rồi `python scripts/nen.py`, chỉ cần khi sửa phông) |
 | `loi/tap01-v2.json` | Lời thoại, người nói, quãng nghỉ sau câu |
 | `giong/` | Giọng mẫu của Linh, Tom, Hart, Max, Student. Giữ nguyên để giọng không đổi giữa các tập |

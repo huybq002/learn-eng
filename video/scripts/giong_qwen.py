@@ -9,7 +9,7 @@ SR, LEAD, WPM = 24000, 1.0, 125          # WPM: tốc độ tối đa khi đang 
 EP = sys.argv[1]
 LINES = json.load(open(f"loi/{EP}.json")); REF = json.load(open("giong/giong.json"))
 norm = lambda s: re.sub(r"[^a-z0-9']", "", s.lower().replace("’", "'"))
-NUM = {"1": "one", "2": "two", "3": "three", "4": "four", "5": "five", "10": "ten"}
+NUM = {"practice": "practise", "café": "cafe", "1": "one", "2": "two", "3": "three", "4": "four", "5": "five", "10": "ten"}
 asr = WhisperModel("models/whisper", device="cpu", compute_type="int8", cpu_threads=4)
 os.makedirs("models/cau", exist_ok=True)
 _m, _p = None, {}
@@ -47,6 +47,22 @@ def fill(t, words, a, b):
     k = [i for i, x in enumerate(t) if x is not None]
     return list(np.maximum.accumulate(np.interp(c[:-1], [c[i] for i in k] + [c[-1]], [t[i] for i in k] + [b])))
 
+def snap(w, t, words):
+    """Đầu mỗi câu nhỏ (sau . ? !) được bắt vào đúng chỗ tiếng nói bắt đầu lại sau quãng lặng."""
+    k = [i + 1 for i, x in enumerate(words[:-1]) if x[-1] in ".?!"]
+    if not k: return t
+    h = SR // 100; loud = np.array([np.abs(w[i:i + h]).max() for i in range(0, len(w), h)]) > .03 * np.abs(w).max()
+    on, run = [], 99
+    for i, x in enumerate(loud):
+        if x:
+            if run >= 10 and i / 100 > .15: on.append((run, i / 100))
+            run = 0
+        else: run += 1
+    if len(on) < len(k): return t
+    for i, x in zip(k, sorted(b for _, b in sorted(on, reverse=True)[:len(k)])): t[i] = x
+    for i in range(len(t) - 2, -1, -1): t[i] = min(t[i], t[i + 1] - .06)
+    return [max(0, x) for x in t]
+
 aud, n, out = [np.zeros(int(LEAD * SR))], int(LEAD * SR), []
 for L in LINES:
     who = {"N": "LINH", "NARRATOR": "LINH"}.get(L["who"], L["who"]); text = L["text"]; words = text.split()
@@ -64,7 +80,7 @@ for L in LINES:
     g = f[:-4] + ".cham.wav"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", f, "-af", f"atempo={q:.3f}", "-ar", str(SR), g], check=True)
     w, _ = sf.read(g); r, t = listen(g, text); dur = len(w) / SR
-    t = fill(t, words, .03, dur - .1)
+    t = snap(w, fill(t, words, .03, dur - .1), words)
     w = w * .075 / np.sqrt((w[np.abs(w) > .01] ** 2).mean()); w[-900:] *= np.linspace(1, 0, 900)
     out.append(dict(id=L["id"], who=L["who"], text=text, start=n / SR, end=(n + len(w)) / SR, words=[dict(w=x, t=round(n / SR + y, 3)) for x, y in zip(words, t)]))
     print(f"{L['id']:8}{L['who']:6}khớp {r:.2f}  {sp:4.0f} -> {len(words) / dur * 60:4.0f} từ/phút  {dur:.2f}s" + ("" if r > .95 else "   << NGHE LẠI"), flush=True)

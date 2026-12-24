@@ -5,6 +5,8 @@
     "studio": "remotion studio src/tap01-v2.tsx",
     "render": "remotion render src/tap01-v2.tsx tap01-v2 out/tap01-v2.mp4 --crf=18",
     "render:thu": "remotion render src/tap01-thu.tsx tap01-thu out/tap01-thu.mp4 --crf=18",
+    "render:c23": "remotion render src/tap01-c23.tsx tap01-c23 out/tap01-c23.mp4 --crf=18",
+    "ngoai": "remotion still src/ngoai.tsx ngoai out/ngoai.png",
     "nen": "remotion still src/nen.tsx nen out/nen.png"
   },
   "dependencies": {

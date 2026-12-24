@@ -1,0 +1,30 @@
+/* Khung dùng chung cho mọi tập: máy quay, phụ đề, chữ bật, nền. taoKhung(d) nhận file giờ của tập. */
+import React from 'react';
+import {AbsoluteFill,Audio,Composition,staticFile,useCurrentFrame,interpolate,Easing,delayRender,continueRender} from 'remotion';
+const h1=delayRender();const ff=new FontFace('BVP',`url(${staticFile('BeVietnamPro-ExtraBold.ttf')})`);ff.load().then(f=>{(document as any).fonts.add(f);continueRender(h1)});
+const BGS=['nen0.jpg','nen1.jpg','nen2.jpg','ngoai0.jpg','ngoai1.jpg'].map(staticFile);const keep:any[]=[];BGS.forEach(u=>{const h=delayRender();const im=new Image();im.src=u;im.decode().then(()=>{keep.push(im);continueRender(h)})});
+export const FPS=30;const {sin,cos,abs,PI,max,min,exp,floor}=Math;
+export const ip=(t:number,a:number,b:number,x:number,y:number,e=Easing.inOut(Easing.cubic))=>interpolate(t,[a,b],[x,y],{extrapolateLeft:'clamp',extrapolateRight:'clamp',easing:e});
+export const pop=(t:number,a:number,dur=.3)=>ip(t,a,a+dur,0,1,Easing.out(Easing.back(2.2)));
+export const S=({t,cx=960,cy=540,z=1,r=0,push=.012,kick=.05,shake=0,bg=1,bx=0,by=0,children,dim}:any)=>{const k=z*(1+push*t+kick*exp(-t*9)),jx=sin(t*1.7)*4+sin(t*61)*shake,jy=cos(t*1.3)*3+cos(t*53)*shake;return <AbsoluteFill style={dim}><svg viewBox="0 0 1920 1080" width="1920" height="1080"><g transform={`translate(${960+jx} ${540+jy}) scale(${k}) rotate(${r}) translate(${-cx} ${-cy})`}>{bg!==null&&<image href={BGS[bg]} x={-900+bx+jx*2} y={-300+by} width="3900" height="2050"/>}{children}</g></svg></AbsoluteFill>};
+export const Burst=({x,y,t,n=14,R=260,col='#fff3cf',w=14}:any)=>t<=0||t>.45?null:<g>{Array.from({length:n},(_,i)=>{const a=i/n*2*PI,p=ip(t,0,.45,0,1,Easing.out(Easing.quad));return <path key={i} d={`M${x+cos(a)*R*(.35+p*.6)} ${y+sin(a)*R*(.35+p*.6)}L${x+cos(a)*R*(.5+p)} ${y+sin(a)*R*(.5+p)}`} stroke={col} strokeWidth={w*(1-p)} strokeLinecap="round"/>})}</g>;
+export const Speed=({t,col='#ffffff',o=.55,n=34,inner=520}:any)=><g opacity={o}>{Array.from({length:n},(_,i)=>{const a=i/n*2*PI+sin(i*7.3)*.09,k=inner+abs(sin(i*3.1+floor(t*12)*1.7))*190;return <path key={i} d={`M${960+cos(a-.018)*1500} ${540+sin(a-.018)*1500}L${960+cos(a)*k*1.25} ${540+sin(a)*k*.8}L${960+cos(a+.018)*1500} ${540+sin(a+.018)*1500}Z`} fill={col}/>})}</g>;
+export const Big=({x,y,s=150,k=1,r=0,fill='#fff',children,st='#2b1b22'}:any)=><g transform={`translate(${x} ${y}) rotate(${r}) scale(${k})`}><text textAnchor="middle" fontFamily="BVP" fontSize={s} fill={fill} stroke={st} strokeWidth={s*.17} strokeLinejoin="round" paintOrder="stroke">{children}</text></g>;
+export const Smoke=({x,y,t,o=.5}:any)=><g>{[0,1,2,3,4].map(i=>{const p=(t*.5+i/5)%1;return <circle key={i} cx={x+sin(i*2+t*2)*34*p+(i-2)*26} cy={y-p*230} r={20+p*46} fill="#dcdfe6" opacity={(1-p)*o}/>})}</g>;
+export const Dust=({T}:{T:number})=><AbsoluteFill><svg viewBox="0 0 1920 1080">{Array.from({length:16},(_,i)=><circle key={i} cx={(i*233+T*(8+i%5*5))%1980-30} cy={(i*151+sin(T*.6+i)*40-T*9+4000)%1080} r={3+i%4*3} fill="#fff3cf" opacity={.13+.1*sin(T+i)}/>)}</svg></AbsoluteFill>;
+const COL:any={LINH:'#e2b23c',N:'#e2b23c',TOM:'#ef8a55',HART:'#8fb4e8'},NM:any={LINH:'Linh',N:'Linh',TOM:'Tom',HART:'Dr Hart'};
+export type SP={t:number;T:number;D:number};
+export const taoKhung=(d:any)=>{const Lx=Object.fromEntries(d.lines.map((l:any)=>[l.id,l])) as any;
+const W=(id:string,i:number)=>Lx[id].words[i].t;
+const cueAt=(T:number)=>[...d.cues].reverse().find((c:any)=>T>=c.start)?.value??'X';
+const lineAt=(T:number)=>d.lines.find((l:any)=>T>=l.start-.05&&T<=l.end+.03);
+const talk=(T:number,who:string,rest?:string)=>{const l=lineAt(T),c=cueAt(T);return l&&l.who===who&&c!=='X'?c:rest};
+const nod=(T:number,who:string)=>{const l=lineAt(T);return l?.who===who?sin(T*8.5)*3.2+sin(T*13)*1.4:0};
+const at=(id:string,o=-.1)=>Lx[id].start+o;
+/* Câu dài được chia trang theo dấu câu, mỗi trang tối đa khoảng 40 ký tự */
+const trang=(l:any)=>{const cau:any[][]=[[]];l.words.forEach((w:any)=>{cau[cau.length-1].push(w);if(/[.?!]$/.test(w.w))cau.push([])});const len=(p:any[])=>p.map(w=>w.w).join(' ').length,P:any[][]=[];cau.filter(c=>c.length).forEach(c=>{const q=P[P.length-1];if(q&&len(l.words)>44&&len([...q,...c])<=40||q&&len(l.words)<=44)q.push(...c);else P.push([...c])});return P};
+const Cap=({T}:{T:number})=>{const l=[...d.lines].reverse().find((l:any)=>T>=l.start-.1);const nx=l&&d.lines[d.lines.indexOf(l)+1];if(!l||T>min(l.end+.2,(nx?.start??99e9)-.12))return null;const P=trang(l),p=[...P].reverse().find((q:any[])=>T>=q[0].t-.06)??P[0],k=p.filter((w:any)=>T>=w.t-.04).length-1;
+ return <div style={{position:'absolute',bottom:44,width:'100%',display:'flex',justifyContent:'center'}}><div style={{position:'relative',background:'rgba(32,24,52,.94)',borderRadius:24,padding:'16px 34px 20px',display:'flex',gap:4,border:`5px solid ${COL[l.who]}`}}><div style={{position:'absolute',top:-36,left:26,background:COL[l.who],color:'#201834',font:'30px BVP',padding:'2px 20px 5px',borderRadius:14}}>{NM[l.who]}</div>{p.map((w:any,i:number)=><span key={i} style={{font:'62px BVP',lineHeight:1.2,padding:'0 10px',borderRadius:12,color:i===k&&T<l.end+.1?'#201834':i<=k?'#fff':'#a79fbd',background:i===k&&T<l.end+.1?'#ffd34d':'transparent'}}>{w.w}</span>)}</div></div>};
+const chay=(id:string,SC:[number,any][],mix:string,Tren?:any)=>{const V=()=>{const T=useCurrentFrame()/FPS;let i=0;SC.forEach(([a],j)=>{if(T>=a)i=j});const a=SC[i][0],b=SC[i+1]?.[0]??d.dur,C=SC[i][1];return <AbsoluteFill style={{background:'#201834'}}><C t={T-a} T={T} D={b-a}/><Dust T={T}/><AbsoluteFill style={{background:'radial-gradient(ellipse at 30% 15%,rgba(255,236,190,.20),transparent 55%),radial-gradient(ellipse at 50% 48%,transparent 55%,rgba(40,18,30,.42))'}}/><Cap T={T}/>{Tren&&<Tren T={T}/>}<Audio src={staticFile(mix)}/></AbsoluteFill>};
+return ()=><Composition id={id} component={V} durationInFrames={floor(d.dur*FPS)} fps={FPS} width={1920} height={1080}/>};
+return {Lx,W,cueAt,lineAt,talk,nod,at,Cap,chay}};

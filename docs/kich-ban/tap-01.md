@@ -71,7 +71,7 @@ Quy ước: mỗi dòng thoại là `- **NGƯỜI NÓI** (diễn xuất): lời`
 
 > Ngón tay Linh tiến chậm tới nút đỏ. Tom quay lại, mắt mở to.
 
-- **TOM** (quay chậm): Nooo!
+- **TOM** (quay chậm): No! No! Nooo!
 
 > PHỤT! Bọt sữa bắn trắng cả màn hình. Bọt trôi xuống, lộ ra Tom trắng xóa như người tuyết. [2s]
 
@@ -423,6 +423,8 @@ Quy ước: mỗi dòng thoại là `- **NGƯỜI NÓI** (diễn xuất): lời`
 **Thẻ:** slow english story, slow english, english listening practice, learn english through story, easy english story, english story for beginners, a2 english listening, english conversation at work, english at a cafe, learn english with animation
 
 **Chương:** lấy mốc giờ thật sau khi dựng.
+
+**Đoạn đăng riêng:** cảnh 2 và 3 đã dựng, xem [dang-video-tap-01-canh-2-3.md](dang-video-tap-01-canh-2-3.md).
 
 **Shorts cắt từ tập này:** cảnh 3 (nút đỏ), cảnh 4 (Go where?), cảnh 8 (delicious).
 

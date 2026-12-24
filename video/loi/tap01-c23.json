@@ -1,0 +1,141 @@
+[
+ {
+  "id": "early",
+  "who": "N",
+  "text": "I am early. I am so early that the door is locked.",
+  "gap": 0.4
+ },
+ {
+  "id": "prac",
+  "who": "N",
+  "text": "So I practise one sentence.",
+  "gap": 0.7
+ },
+ {
+  "id": "h1",
+  "who": "LINH",
+  "text": "Hello. I'm Linh. Nice to meet you.",
+  "gap": 1.5
+ },
+ {
+  "id": "h2",
+  "who": "LINH",
+  "text": "Hello! I'm Linh! Nice to meet you!",
+  "gap": 1.9
+ },
+ {
+  "id": "friend",
+  "who": "TOM",
+  "text": "Good morning. Is that your friend?",
+  "gap": 0.25
+ },
+ {
+  "id": "ah",
+  "who": "LINH",
+  "text": "Ah!",
+  "gap": 1.5
+ },
+ {
+  "id": "tom",
+  "who": "TOM",
+  "text": "I'm Tom. I work here. And you are?",
+  "gap": 2.0
+ },
+ {
+  "id": "nice",
+  "who": "LINH",
+  "text": "Hello! I'm... nice!",
+  "gap": 1.4
+ },
+ {
+  "id": "good",
+  "who": "TOM",
+  "text": "Good to know. Come in, Nice.",
+  "gap": 1.3
+ },
+ {
+  "id": "cups",
+  "who": "TOM",
+  "text": "Cups are here. Milk is there. Sugar is up there. Spoons are down here. Okay?",
+  "gap": 0.3,
+  "wpm": 165
+ },
+ {
+  "id": "yes",
+  "who": "LINH",
+  "text": "Yes. Yes. Okay.",
+  "gap": 0.5
+ },
+ {
+  "id": "milk",
+  "who": "N",
+  "text": "I understand one word. Milk.",
+  "gap": 1.0
+ },
+ {
+  "id": "mach",
+  "who": "TOM",
+  "text": "And this is the coffee machine. Very important.",
+  "gap": 0.45
+ },
+ {
+  "id": "never",
+  "who": "TOM",
+  "text": "Never press the red button.",
+  "gap": 0.5
+ },
+ {
+  "id": "yok",
+  "who": "LINH",
+  "text": "Yes. Okay.",
+  "gap": 0.6
+ },
+ {
+  "id": "hear",
+  "who": "N",
+  "text": "I hear three words. Press. Red. Button.",
+  "gap": 1.7
+ },
+ {
+  "id": "nooo",
+  "who": "TOM",
+  "text": "No! No! Nooo!",
+  "gap": 3.0
+ },
+ {
+  "id": "said",
+  "who": "LINH",
+  "text": "You said, press the red button.",
+  "gap": 0.6
+ },
+ {
+  "id": "said2",
+  "who": "TOM",
+  "text": "I said, never press the red button.",
+  "gap": 0.7
+ },
+ {
+  "id": "mean",
+  "who": "LINH",
+  "text": "Oh. What does never mean?",
+  "gap": 0.6
+ },
+ {
+  "id": "def",
+  "who": "TOM",
+  "text": "Never means not today. Not tomorrow. Not one time!",
+  "gap": 0.7
+ },
+ {
+  "id": "wr",
+  "who": "LINH",
+  "text": "Never. Not one time.",
+  "gap": 0.9
+ },
+ {
+  "id": "towel",
+  "who": "TOM",
+  "text": "Good. Now, please, find me a towel.",
+  "gap": 2.2
+ }
+]
