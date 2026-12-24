@@ -2,8 +2,10 @@
   "name": "learn-eng-video",
   "private": true,
   "scripts": {
-    "studio": "remotion studio src/tap01-thu.tsx",
-    "render": "remotion render src/tap01-thu.tsx tap01-thu out/tap01-thu.mp4 --crf=18"
+    "studio": "remotion studio src/tap01-v2.tsx",
+    "render": "remotion render src/tap01-v2.tsx tap01-v2 out/tap01-v2.mp4 --crf=18",
+    "render:thu": "remotion render src/tap01-thu.tsx tap01-thu out/tap01-thu.mp4 --crf=18",
+    "nen": "remotion still src/nen.tsx nen out/nen.png"
   },
   "dependencies": {
     "@remotion/cli": "4.0.551",

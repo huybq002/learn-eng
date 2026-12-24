@@ -20,18 +20,18 @@ python scripts/cai_dat.py
 ## Làm video
 
 ```bash
-python scripts/giong_doc.py
+python scripts/giong_doc_v2.py
 ```
 
 ```bash
-python scripts/am_thanh.py
+python scripts/am_thanh_v2.py
 ```
 
 ```bash
 npm run render
 ```
 
-Kết quả: `out/tap01-thu.mp4`. Xem và chỉnh trực tiếp bằng `npm run studio`.
+Kết quả: `out/tap01-v2.mp4`. Xem và chỉnh trực tiếp bằng `npm run studio`.
 
 ## Các file
 
@@ -39,6 +39,9 @@ Kết quả: `out/tap01-thu.mp4`. Xem và chỉnh trực tiếp bằng `npm run 
 |---|---|
 | `src/char.tsx` | Nhân vật Linh, Tom, bác sĩ Hart: dáng, nét mặt, khẩu hình, tay chân |
 | `src/props.tsx` | Quán cà phê, cốc, laptop, túi, bàn ghế |
+| `src/tap01-v2.tsx` | **Bản mới (48 giây):** nhân vật tự thoại, dừng hình, tua ngược, câu đố |
+| `src/nen.tsx`, `scripts/nen.py` | Phông quán cà phê rõ nét, mờ, lạnh (`npm run nen` rồi `python scripts/nen.py`, chỉ cần khi sửa phông) |
+| `scripts/giong_doc_v2.py`, `scripts/am_thanh_v2.py` | Giọng từng nhân vật, nhạc và tiếng động của bản mới |
 | `src/tap01-thu.tsx` | Các cảnh và phụ đề của video thử tập 1 |
 | `src/tap01-thu.json` | Mốc giờ từng từ và khẩu hình, do `giong_doc.py` tạo |
 | `scripts/giong_doc.py` | Lời đọc, tốc độ (`sp*.8` là hệ số chậm chung), quãng nghỉ |
