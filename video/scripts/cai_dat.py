@@ -1,13 +1,11 @@
-"""Tải mô hình giọng Kokoro và Rhubarb Lip Sync vào models/ (khoảng 360 MB, chạy một lần)."""
+"""Tải Qwen3-TTS, Whisper (canh giờ từng từ) và Rhubarb Lip Sync vào models/ (khoảng 9 GB, chạy một lần)."""
 import os, platform, stat, urllib.request, zipfile
 from pathlib import Path
+from huggingface_hub import snapshot_download
 
-HF = "https://huggingface.co/"
 OS_NAME = {"Darwin": "macOS", "Windows": "Windows"}.get(platform.system(), "Linux")
 M = Path("models"); M.mkdir(exist_ok=True)
 FILES = {
-    "kokoro-timestamped.onnx": HF + "onnx-community/Kokoro-82M-v1.0-ONNX-timestamped/resolve/main/onnx/model.onnx",
-    "voices-v1.0.bin": HF + "fastrtc/kokoro-onnx/resolve/main/voices-v1.0.bin",
     "rhubarb.zip": f"https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.14.0/Rhubarb-Lip-Sync-1.14.0-{OS_NAME}.zip",
 }
 for name, url in FILES.items():
@@ -19,4 +17,10 @@ with zipfile.ZipFile(M / "rhubarb.zip") as z:
     z.extractall(M)
 for f in M.glob("Rhubarb*/rhubarb"):
     os.chmod(f, f.stat().st_mode | stat.S_IEXEC)
+for repo, name in {
+    "Qwen/Qwen3-TTS-12Hz-1.7B-Base": "qwen-Base",                  # nhân bản giọng mẫu
+    "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign": "qwen-VoiceDesign",    # chỉ cần khi tạo nhân vật mới
+    "Systran/faster-whisper-base.en": "whisper",
+}.items():
+    print("Đang tải", repo); snapshot_download(repo, local_dir=M / name)
 print("Xong")

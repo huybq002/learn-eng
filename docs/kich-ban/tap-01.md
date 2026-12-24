@@ -434,5 +434,5 @@ Quy ước: mỗi dòng thoại là `- **NGƯỜI NÓI** (diễn xuất): lời`
 
 ## Cần bạn quyết
 
-- **"Trời ơi!"** giọng Kokoro không nói được tiếng Việt. Tốt nhất là một người Việt thu âm hai lần câu này (cảnh 7 và 11).
-- **Giọng Max:** Kokoro không có giọng trẻ em. Có thể nâng cao độ một giọng nữ, hoặc thu âm thật.
+- **"Trời ơi!"** Qwen3-TTS không hỗ trợ tiếng Việt. Tốt nhất là một người Việt thu âm hai lần câu này (cảnh 7 và 11).
+- **Giọng Max:** đã có giọng mẫu ở `video/giong/MAX.wav`, chờ duyệt.

@@ -1,6 +1,6 @@
 """Nhạc và tiếng động tự tổng hợp cho tap01-v2, canh theo mốc giờ trong src/tap01-v2.json."""
 import numpy as np,soundfile as sf,json,subprocess
-v,sr=sf.read('public/voice-02.wav');d=json.load(open('src/tap01-v2.json'));L={x['id']:x for x in d['lines']};N=len(v);T=np.arange(N)/sr;r=np.random.default_rng(1);bed=np.zeros(N);mus=np.zeros(N)
+v,sr=sf.read('public/voice-tap01-v2.wav');d=json.load(open('src/tap01-v2.json'));L={x['id']:x for x in d['lines']};N=len(v);T=np.arange(N)/sr;r=np.random.default_rng(1);bed=np.zeros(N);mus=np.zeros(N)
 s=lambda i:L[i]['start'];e=lambda i:L[i]['end'];w=lambda i,k:L[i]['words'][k]['t'];pi2=2*np.pi
 def add(t0,x,b=None):
     b=bed if b is None else b;a=max(0,int(t0*sr));n=min(len(x),N-a)

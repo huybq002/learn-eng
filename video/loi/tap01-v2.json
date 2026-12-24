@@ -1,0 +1,98 @@
+[
+ {
+  "id": "laptop",
+  "who": "HART",
+  "text": "My laptop!",
+  "gap": 0.35
+ },
+ {
+  "id": "no",
+  "who": "LINH",
+  "text": "Oh no. No, no, no!",
+  "gap": 0.3
+ },
+ {
+  "id": "me",
+  "who": "N",
+  "text": "This is me. It is my first day at work.",
+  "gap": 0.45
+ },
+ {
+  "id": "early",
+  "who": "N",
+  "text": "Ten minutes earlier.",
+  "gap": 0.55
+ },
+ {
+  "id": "hi",
+  "who": "TOM",
+  "text": "Hi! I'm Tom. And you are?",
+  "gap": 0.4
+ },
+ {
+  "id": "nice",
+  "who": "LINH",
+  "text": "Hello! I am... nice!",
+  "gap": 0.7
+ },
+ {
+  "id": "good",
+  "who": "TOM",
+  "text": "Good to know. Nice to meet you, Nice!",
+  "gap": 0.45
+ },
+ {
+  "id": "four",
+  "who": "TOM",
+  "text": "Table four, please. Be careful. It's hot!",
+  "gap": 0.3
+ },
+ {
+  "id": "ok",
+  "who": "LINH",
+  "text": "No problem!",
+  "gap": 0.35
+ },
+ {
+  "id": "steps",
+  "who": "N",
+  "text": "One step. Two steps. Three steps.",
+  "gap": 0.2
+ },
+ {
+  "id": "whoa",
+  "who": "LINH",
+  "text": "Whoa!",
+  "gap": 2.7
+ },
+ {
+  "id": "five",
+  "who": "HART",
+  "text": "Five years of work was on that computer.",
+  "gap": 0.6
+ },
+ {
+  "id": "del",
+  "who": "LINH",
+  "text": "I am so... so... delicious!",
+  "gap": 0.75
+ },
+ {
+  "id": "sorry",
+  "who": "TOM",
+  "text": "Sorry! Say sorry!",
+  "gap": 0.35
+ },
+ {
+  "id": "what",
+  "who": "HART",
+  "text": "What did you say?",
+  "gap": 0.55
+ },
+ {
+  "id": "quiz",
+  "who": "LINH",
+  "text": "What should I say?",
+  "gap": 4.1
+ }
+]
